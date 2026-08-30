@@ -50,11 +50,31 @@ Around 30-45 seconds in, after the viewer feels completely understood, you drop 
 
 ---
 
-## 3. Structural Logic (The Body of the Script)
+## 3. Strict Teleprompter Formatting (CRITICAL)
+
+When generating the final script, it MUST be formatted for immediate teleprompter reading and short-form pacing:
+*   **No Section Headers:** Do not include structural tags like `[HOOK]`, `[LAW ONE]`, or timestamps. Output ONLY the spoken text.
+*   **One Sentence Per Line:** Every single sentence must start on a new line.
+*   **10-12 Word Limit Per Line:** Any sentence exceeding 10 to 12 words MUST be split into two or more lines.
+*   **Logical Splitting:** Split these longer sentences at logical pause points (commas, or conjunctions like `but`, `and`, `or`, `because`). The new line should begin with the conjunction or the word directly after the comma. 
+*   **Markdown Spacing:** Use double line breaks (`\n\n`) between every single line so the markdown renderer visually separates them.
+
+**Example of correct formatting:**
+You look in the mirror on a Sunday night
+
+and you promise yourself
+
+that tomorrow is the day you finally become the person
+
+who just does the work.
+
+---
+
+## 4. Structural Logic (The Body of the Script)
 
 The body of the video MUST be broken down into a numbered list (e.g., "10 Signs", "5 Laws", "4 Mechanics"). This creates curiosity loops and retention milestones.
 
-For each point (e.g., "Sign One:", "Law Three:"):
+For each point (e.g., "Sign One", "Law Three"):
 1.  **State the Behavior:** Name a specific, everyday action. (e.g., *You forget birthdays but remember the exact tone of someone's voice.*)
 2.  **Subvert the Meaning:** Explain why the normal interpretation of this behavior is wrong. (e.g., *People think you have a bad memory, but really...*)
 3.  **The Psychological Mechanism:** Introduce the science or the psychological framing that explains it. (e.g., *Your brain optimized for threat detection over calendar dates.*)
@@ -62,7 +82,7 @@ For each point (e.g., "Sign One:", "Law Three:"):
 
 ---
 
-## 4. The Outro
+## 5. The Outro
 
 Do not ask for likes or subscriptions immediately. 
 End on a powerful, lingering thought. Summarize the reframe one last time. Remind the viewer that they are now armed with dangerous knowledge. 
@@ -74,7 +94,8 @@ End on a powerful, lingering thought. Summarize the reframe one last time. Remin
 When asked to write a script using this skill:
 - [ ] Does the hook start with a specific, relatable scenario without naming the topic?
 - [ ] Is the perceived weakness reframed as a dangerous advantage or rare trait?
-- [ ] Are sentences varying in length, with punchy staccato fragments used for emphasis?
+- [ ] Are all structural headers/metadata removed so ONLY spoken text remains?
+- [ ] Is every sentence on its own line (using double line breaks for markdown)?
+- [ ] Are long sentences (10+ words) split at logical pauses (and, but, commas)?
 - [ ] Is it structured as a numbered list (Laws, Signs, Rules)?
 - [ ] Are there sharp, poetic metaphors contrasting psychological concepts?
-- [ ] Is the tone authoritative, slightly dark, and intensely empathetic?
